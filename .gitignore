@@ -17,14 +17,12 @@ media/
 staticfiles/
 
 # Environment
-.env
 venv/
 env/
 ENV/
 *.env
 
 # VSCode settings
-.vscode/
 
 # OS files
 .DS_Store
@@ -55,3 +53,7 @@ coverage.xml
 # PostgreSQL dumps
 *.sql
 *.backup
+
+# Settings files (if you want to ignore local settings)
+local_settings.py
+config.bat
