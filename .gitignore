@@ -16,14 +16,12 @@ __pycache__/
 
 
 # Environment
-.env
 venv/
 env/
 ENV/
 *.env
 
 # VSCode settings
-.vscode/
 
 # OS files
 .DS_Store
@@ -57,3 +55,4 @@ coverage.xml
 
 # Ignore only local settings
 /local_settings.py
+config.bat
